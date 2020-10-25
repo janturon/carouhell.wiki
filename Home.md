@@ -6,7 +6,7 @@
  <tr><td>data-stay<td>-<td>int<td>Time (in ms) for the frame to stay before rolling to next one. Default 4000.
  <tr><td>data-load<td>-<td>JS<td>Code to execute when all extensions are loaded for this element; `this` points to the ul element.
  <tr><td>data-paused<td>-<td>bool<td>Falsy: autoplay (default). Anything else: start stopped.
- <tr><td>data-hover-pause<td>-<td>bool<td>Falsy: nothing (default). Anything else: pause rotation on mouseover event.
+ <tr><td>data&#8209;hover&#8209;pause<td>-<td>bool<td>Falsy: nothing (default). Anything else: pause rotation on mouseover event.
  <tr><td>data-dir<td>buttons<td>int<td>Positive number: rotate images left to right. Anything else: right to left (default). To change the direction, pause, then play needs to be called.
  <tr><td>data-left<td>buttons<td>ID<td>Element shifting frame to left if clicked. It also pauses rotation.
  <tr><td>data-right<td>buttons<td>ID<td>Element shifting frame to right if clicked. It also pauses rotation.
