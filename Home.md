@@ -42,7 +42,7 @@ carouhell = (f => u => { f(u)
 To bind the custom opacity in @media CSS, this pattern is recommended
 
 ```
-/* feeds 0.9 to the o parameter in carouhell.mediaCSS when max-width is 900px */
+/* feeds 9 (0.9 x 10) to the parameter in carouhell.mediaCSS when max-width is 900px */
 @media (max-width: 900px) {
   .carouhell+.css { opacity: 0.9 }
 }
