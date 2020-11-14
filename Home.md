@@ -5,14 +5,14 @@ List of all features of all the extensions.
 ## Data attributes
 <table>
  <tr><th>Attribute<th>Extension<th>Type<th>Description
- <tr><td>data-stay<td>-<td>int<td>Time (in ms) for the frame to stay before rolling to next one. Default 4000.
- <tr><td>data-load<td>-<td>JS<td>Code to execute when all extensions are loaded for this element; `this` points to the ul element.
- <tr><td>data-dir<td>buttons<td>int<td>Positive number: rotate images left to right. Anything else: right to left (default). To change the direction, pause, then play needs to be called.
- <tr><td>data-left<td>-, buttons<td>ID<td>Element shifting frame to left if clicked. It also pauses rotation.
- <tr><td>data-right<td>buttons<td>ID<td>Element shifting frame to right if clicked. It also pauses rotation.
- <tr><td>data-play<td>buttons<td>ID<td>Element starting or resuming rotation if clicked.
- <tr><td>data-pause<td>buttons<td>ID<td>Element pausing rotation if clicked.
- <tr><td>data-stripe<td>stripe<td>ID<td>Element where an empty b element for each li item is generated (the active one has <i>active</i> class set)
+ <tr><td>data&#8209;stay<td>-<td>int<td>Time (in ms) for the frame to stay before rolling to next one. Default 4000.
+ <tr><td>data&#8209;load<td>-<td>JS<td>Code to execute when all extensions are loaded for this element; `this` points to the ul element.
+ <tr><td>data&#8209;dir<td>buttons<td>int<td>Positive number: rotate images left to right. Anything else: right to left (default). To change the direction, pause, then play needs to be called.
+ <tr><td>data&#8209;left<td>-, buttons<td>ID<td>Element shifting frame to left if clicked. It also pauses rotation.
+ <tr><td>data&#8209;right<td>buttons<td>ID<td>Element shifting frame to right if clicked. It also pauses rotation.
+ <tr><td>data&#8209;play<td>buttons<td>ID<td>Element starting or resuming rotation if clicked.
+ <tr><td>data&#8209;pause<td>buttons<td>ID<td>Element pausing rotation if clicked.
+ <tr><td>data&#8209;stripe<td>stripe<td>ID<td>Element where an empty b element for each li item is generated (the active one has <i>active</i> class set)
 </table>
 
 ## DOM element attributes
